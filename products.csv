@@ -1,0 +1,61 @@
+product_id,name,categ_id,sales_price,is_published
+55,Barista House Blend,All / Premium Blends,10.93,TRUE
+23,Breakfast Coffee,All / Filter Coffee,13.77,TRUE
+35,Cafissimo Brazil Capsule,All / Capsules,11.54,TRUE
+37,Cafissimo Caffe Crema Capsule,All / Capsules,14.72,TRUE
+40,Cafissimo Caramel Capsule,All / Capsules,7.31,TRUE
+31,Cafissimo Classico Capsule,All / Capsules,12.32,TRUE
+34,Cafissimo Colombia Capsule,All / Capsules,12.02,TRUE
+38,Cafissimo Decaf Capsule,All / Capsules,8.08,TRUE
+32,Cafissimo Espresso Capsule,All / Capsules,8.39,TRUE
+36,Cafissimo Ethiopia Capsule,All / Capsules,7.92,TRUE
+33,Cafissimo Intense Capsule,All / Capsules,6.27,TRUE
+39,Cafissimo Vanilla Capsule,All / Capsules,13.44,TRUE
+51,Caramel Roast,All / Seasonal & Flavored,12.88,TRUE
+52,Chocolate Mocha Blend,All / Seasonal & Flavored,11.21,TRUE
+47,Christmas Roast,All / Seasonal & Flavored,9.8,TRUE
+48,Cinnamon Arabica,All / Seasonal & Flavored,11.28,TRUE
+25,Classic Filter Roast,All / Filter Coffee,11.72,TRUE
+43,Decaf Crema,All / Decaf,11.37,TRUE
+42,Decaf Espresso,All / Decaf,12.84,TRUE
+15,Espresso Barista Classic,All / Espresso,9.98,TRUE
+16,Espresso Barista Intense,All / Espresso,7.82,TRUE
+17,Espresso Crema,All / Espresso,10.49,TRUE
+19,Espresso Dark Roast,All / Espresso,13.2,TRUE
+11,Espresso Milano,All / Espresso,11.07,TRUE
+13,Espresso Napoli,All / Espresso,9.63,TRUE
+20,Espresso Premium Blend,All / Espresso,8.65,TRUE
+12,Espresso Roma,All / Espresso,8,TRUE
+14,Espresso Sicilia,All / Espresso,13.47,TRUE
+18,Espresso Supremo,All / Espresso,7.18,TRUE
+29,Family Blend,All / Filter Coffee,14.25,TRUE
+21,Feine Milde,All / Filter Coffee,12.09,TRUE
+26,German House Blend,All / Filter Coffee,14.55,TRUE
+54,Gingerbread Roast,All / Seasonal & Flavored,8.83,TRUE
+49,Hazelnut Arabica,All / Seasonal & Flavored,9.39,TRUE
+60,Limited Edition Estate Coffee,All / Premium Blends,12.58,TRUE
+22,Mild Filter Gold,All / Filter Coffee,14.37,TRUE
+24,Morning Blend,All / Filter Coffee,9.18,TRUE
+27,Nordic Light Roast,All / Filter Coffee,11.41,TRUE
+44,Organic Decaf Blend,All / Decaf,7.39,TRUE
+56,Organic Fairtrade Blend,All / Premium Blends,12.42,TRUE
+57,Premium Crema Gold,All / Premium Blends,11.08,TRUE
+45,Premium Decaf Selection,All / Decaf,12.02,TRUE
+30,Premium Filter Selection,All / Filter Coffee,11.08,TRUE
+1,Privat Kaffee African Blue,All / Single Origin,6.02,TRUE
+2,Privat Kaffee Brazil Mild,All / Single Origin,8.74,TRUE
+3,Privat Kaffee Colombia Fino,All / Single Origin,7.39,TRUE
+9,Privat Kaffee Costa Rica Tarrazu,All / Single Origin,13.55,TRUE
+5,Privat Kaffee Ethiopia Aroma,All / Single Origin,12.48,TRUE
+4,Privat Kaffee Guatemala Grande,All / Single Origin,10.6,TRUE
+6,Privat Kaffee Kenya Highlands,All / Single Origin,11.67,TRUE
+10,Privat Kaffee Panama Select,All / Single Origin,7.23,TRUE
+8,Privat Kaffee Peru Organic,All / Single Origin,14.33,TRUE
+7,Privat Kaffee Sumatra Reserve,All / Single Origin,9.8,TRUE
+53,Pumpkin Spice Coffee,All / Seasonal & Flavored,10.03,TRUE
+58,Roasters Choice,All / Premium Blends,11.86,TRUE
+59,Signature Arabica Blend,All / Premium Blends,9.87,TRUE
+41,Swiss Water Decaf,All / Decaf,9.98,TRUE
+28,Traditional Roast,All / Filter Coffee,6.16,TRUE
+50,Vanilla Arabica,All / Seasonal & Flavored,13.6,TRUE
+46,Winter Blend,All / Seasonal & Flavored,13.97,TRUE

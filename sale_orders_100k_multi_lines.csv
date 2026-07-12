@@ -1,0 +1,49 @@
+name,partner_id/id,state,date_order,order_line/name,order_line/product_id/id,order_line/product_uom_qty,order_line/price_unit,order_line/tax_id/name
+SO000001,478,sale,2026-04-18 00:00:00,Organic Decaf Blend,44,4,7.39,19% VAT
+SO000001,478,sale,2026-04-18 00:00:00,Cafissimo Classico Capsule,31,3,12.32,19% VAT
+SO000001,478,sale,2026-04-18 00:00:00,Cafissimo Caramel Capsule,40,4,7.31,19% VAT
+SO000001,478,sale,2026-04-18 00:00:00,Premium Decaf Selection,45,4,12.02,19% VAT
+SO000001,478,sale,2026-04-18 00:00:00,Breakfast Coffee,23,3,13.77,19% VAT
+SO000001,478,sale,2026-04-18 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Traditional Roast,28,4,6.16,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Pumpkin Spice Coffee,53,2,10.03,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Cafissimo Brazil Capsule,35,3,11.54,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Espresso Crema,17,2,10.49,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Cafissimo Caramel Capsule,40,2,7.31,19% VAT
+SO000002,59,sale,2026-02-12 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000003,392,sale,2026-04-13 00:00:00,Hazelnut Arabica,49,1,9.39,19% VAT
+SO000003,392,sale,2026-04-13 00:00:00,Signature Arabica Blend,59,1,9.87,19% VAT
+SO000003,392,sale,2026-04-13 00:00:00,Gingerbread Roast,54,1,8.83,19% VAT
+SO000003,392,sale,2026-04-13 00:00:00,Vanilla Arabica,50,3,13.6,19% VAT
+SO000003,392,sale,2026-04-13 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000004,497,sale,2026-04-14 00:00:00,Swiss Water Decaf,41,3,9.98,19% VAT
+SO000004,497,sale,2026-04-14 00:00:00,Privat Kaffee Peru Organic,8,2,14.33,19% VAT
+SO000004,497,sale,2026-04-14 00:00:00,Cafissimo Caffe Crema Capsule,37,2,14.72,19% VAT
+SO000004,497,sale,2026-04-14 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000005,192,sale,2026-02-17 00:00:00,Cafissimo Classico Capsule,31,2,12.32,19% VAT
+SO000005,192,sale,2026-02-17 00:00:00,Feine Milde,21,3,12.09,19% VAT
+SO000005,192,sale,2026-02-17 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Mild Filter Gold,22,2,14.37,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Cafissimo Colombia Capsule,34,3,12.02,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Espresso Crema,17,3,10.49,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Espresso Supremo,18,3,7.18,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Espresso Premium Blend,20,4,8.65,19% VAT
+SO000006,37,sale,2026-02-04 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000007,110,sale,2026-04-19 00:00:00,Premium Filter Selection,30,2,11.08,19% VAT
+SO000007,110,sale,2026-04-19 00:00:00,Nordic Light Roast,27,3,11.41,19% VAT
+SO000007,110,sale,2026-04-19 00:00:00,Espresso Milano,11,1,11.07,19% VAT
+SO000007,110,sale,2026-04-19 00:00:00,Privat Kaffee African Blue,1,4,6.02,19% VAT
+SO000007,110,sale,2026-04-19 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000008,346,sale,2026-03-15 00:00:00,Espresso Dark Roast,19,3,13.2,19% VAT
+SO000008,346,sale,2026-03-15 00:00:00,Mild Filter Gold,22,1,14.37,19% VAT
+SO000008,346,sale,2026-03-15 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000009,78,sale,2026-02-12 00:00:00,Privat Kaffee Ethiopia Aroma,5,4,12.48,19% VAT
+SO000009,78,sale,2026-02-12 00:00:00,Espresso Barista Intense,16,4,7.82,19% VAT
+SO000009,78,sale,2026-02-12 00:00:00,Privat Kaffee Sumatra Reserve,7,4,9.8,19% VAT
+SO000009,78,sale,2026-02-12 00:00:00,Cafissimo Ethiopia Capsule,36,4,7.92,19% VAT
+SO000009,78,sale,2026-02-12 00:00:00,Delivery,9999,1,60.0,19% VAT
+SO000010,491,sale,2026-04-24 00:00:00,Swiss Water Decaf,41,4,9.98,19% VAT
+SO000010,491,sale,2026-04-24 00:00:00,Cafissimo Decaf Capsule,38,4,8.08,19% VAT
+SO000010,491,sale,2026-04-24 00:00:00,Breakfast Coffee,23,4,13.77,19% VAT
+SO000010,491,sale,2026-04-24 00:00:00,Espresso Milano,11,1,11.07,19% VAT
+SO000010,491,sale,2026-04-24 00:00:00,Delivery,9999,1,60.0,19% VAT
